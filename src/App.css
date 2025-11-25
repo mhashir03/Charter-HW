@@ -1,0 +1,26 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.App-header {
+  text-align: center;
+  background: #003087;
+  color: white;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.App-header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.App-header p {
+  font-size: 1rem;
+}
+
+main {
+  background: white;
+  padding: 30px;
+}
